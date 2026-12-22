@@ -18,6 +18,8 @@ local function init()
 
 	require('neo-tree').setup({
 		filesystem = {
+			follow_current_file = { enabled = true }, -- 启用跟随当前文件
+			leave_dirs_open = true, -- 可选：保持目录展开状态
 			window = {
 				mappings = {
 					['<leader>e'] = 'close_window',

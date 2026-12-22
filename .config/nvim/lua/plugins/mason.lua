@@ -14,6 +14,7 @@ local function init()
 		-- Rust LSP is managed by rustaceanvim (see rust.lua).
 		taplo = {}, -- toml lsp
 		zls = {}, -- lsp for zig
+		vtsls = {}, -- lsp for ts
 		lua_ls = {
 			on_init = function(client)
 				client.server_capabilities.documentFormattingProvider = false -- Disable formatting (formatting is done by stylua)
